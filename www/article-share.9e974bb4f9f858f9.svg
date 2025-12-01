@@ -1,0 +1,12 @@
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M9.8457 17.4127C9.84669 17.411 9.84724 17.41 9.84828 17.4082C9.84742 17.4097 9.84656 17.4112 9.8457 17.4127Z" fill="black"/>
+<path d="M9.85504 17.3955C9.85269 17.3997 9.85015 17.4041 9.84766 17.4087C9.85057 17.4033 9.85287 17.3994 9.85504 17.3955Z" fill="black"/>
+<path d="M9.86426 17.3808C9.86556 17.3784 9.86576 17.3782 9.86426 17.3808V17.3808Z" fill="black"/>
+<path d="M9.84132 17.4199C9.83845 17.4251 9.83596 17.4296 9.83398 17.433C9.83568 17.43 9.83822 17.4256 9.84132 17.4199Z" fill="black"/>
+<circle opacity="0.7" cx="18.5" cy="18.5" r="2.5" fill="#C9EBE9"/>
+<circle cx="5.5" cy="11.5" r="3.5" stroke="#009891" stroke-width="2" stroke-linecap="round"/>
+<circle cx="17.5" cy="6.5" r="3.5" stroke="#009891" stroke-width="2" stroke-linecap="round"/>
+<circle cx="17.5" cy="17.5" r="3.5" stroke="#009891" stroke-width="2" stroke-linecap="round"/>
+<path d="M9 10L14 7.5" stroke="#009891" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14 16.5L8 14" stroke="#009891" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

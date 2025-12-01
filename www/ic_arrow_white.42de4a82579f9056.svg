@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="8px" height="12px" viewBox="0 0 8 12" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Triangle Copy</title>
+    <g id="060721" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Page/任務牆s1" transform="translate(-126.000000, -260.000000)" fill="#FFFFFF" fill-rule="nonzero">
+            <g id="Group-7" transform="translate(10.000000, 226.000000)">
+                <g id="Group-36" transform="translate(20.000000, 27.015837)">
+                    <path d="M99.9999931,8.79623862 L105.548802,15.137734 C105.912484,15.5533706 105.870366,16.1851333 105.45473,16.5488153 C105.272438,16.7083204 105.038448,16.7962386 104.796225,16.7962386 L95.2037614,16.7962386 C94.6514766,16.7962386 94.2037614,16.3485234 94.2037614,15.7962386 C94.2037614,15.5540155 94.2916796,15.3200255 94.4511847,15.137734 L99.9999931,8.79623862 L99.9999931,8.79623862 Z" id="Triangle-Copy" transform="translate(100.000000, 12.796239) rotate(-270.000000) translate(-100.000000, -12.796239) "></path>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

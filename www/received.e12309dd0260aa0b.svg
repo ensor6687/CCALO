@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="200px" height="178px" viewBox="0 0 200 178" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:bx="https://boxy-svg.com">
+  <title>Group</title>
+  <defs>
+    <rect id="path-1" x="0" y="0" width="200" height="178" rx="6"/>
+  </defs>
+  <g id="060721" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd" transform="matrix(1, 0, 0, 1, 1.675294, 3.141177)" bx:origin="0.432 0.532">
+    <g id="Group">
+      <mask id="mask-2" fill="white">
+        <rect x="0" y="0" width="200" height="178" rx="6" transform="matrix(1, 0, 0, 1, 0, 0)"/>
+      </mask>
+      <g id="Rectangle"/>
+      <g id="Group-58" mask="url(#mask-2)">
+        <g transform="translate(46.452851, 87.445466) rotate(-15.000000) translate(-46.452851, -87.445466) translate(-35.547149, 59.445466)">
+          <rect id="Rectangle" stroke="#C01018" stroke-width="4" fill-opacity="0.4" fill="#FFFFFF" fill-rule="evenodd" x="0" y="0" width="164" height="56" rx="8"/>
+          <path d="M15.108783,5.25881905 L154.108783,5.25881905 C156.870207,5.25881905 159.108783,7.4973953 159.108783,10.258819 L159.108783,45.258819 C159.108783,48.0202428 156.870207,50.258819 154.108783,50.258819 L15.108783,50.258819 C12.3473592,50.258819 10.108783,48.0202428 10.108783,45.258819 L10.108783,10.258819 C10.108783,7.4973953 12.3473592,5.25881905 15.108783,5.25881905 Z" id="Rectangle" stroke="#FF625E" stroke-width="1" fill="none" stroke-dasharray="2"/>
+          <text id="已過期" stroke="none" fill="none" font-family="PingFangTC-Medium, PingFang TC" font-size="32" font-weight="400" style="white-space: pre;"><tspan x="0" dy="1em">​</tspan>                        <tspan x="46.1213203" y="40.6742346" fill="#C01018">已完成</tspan><tspan x="0" dy="1em">​</tspan>                    </text>
+        </g>
+      </g>
+      <path d="M27.1899423,69.9754837 C27.1899423,69.9754837 37.5570017,75.1998287 39.5512511,70.0893866 C41.8948027,64.0838578 27.7224382,55.8904448 14.9045687,54.9070833 C2.9058506,53.9854193 -5.01229718,61.7963085 -5.00945038,65.6576158 C-5.00185609,74.4888849 9.24644364,77.681962 13.6886555,76.6435475 C18.7715711,75.4561101 14.6910008,71.9260704 14.6910008,71.9260704 C14.6910008,71.9260704 24.4781048,78.5381319 28.7143423,74.9236142 C31.3910598,72.6408109 27.1899423,69.9754837 27.1899423,69.9754837" id="Fill-65" fill="#989899" mask="url(#mask-2)" transform="translate(17.398994, 65.832147) scale(-1, -1) rotate(158.000000) translate(-17.398994, -65.832147) "/>
+    </g>
+  </g>
+</svg>

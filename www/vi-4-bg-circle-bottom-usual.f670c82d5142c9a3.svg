@@ -1,0 +1,60 @@
+<svg width="375" height="220" viewBox="0 0 375 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_3385_23368)">
+<rect width="375" height="220" fill="#EDF5F4"/>
+<rect y="-592" width="375" height="812" fill="url(#paint0_linear_3385_23368)"/>
+<g filter="url(#filter0_f_3385_23368)">
+<circle cx="135.209" cy="135.209" r="135.209" transform="matrix(-0.555459 -0.831544 -0.831544 0.555459 236.07 163.945)" fill="url(#paint1_linear_3385_23368)"/>
+</g>
+<g filter="url(#filter1_b_3385_23368)">
+<circle cx="374.5" cy="280.5" r="262.5" fill="url(#paint2_linear_3385_23368)" fill-opacity="0.5"/>
+</g>
+<g filter="url(#filter2_bf_3385_23368)">
+<ellipse cx="115.929" cy="-131.555" rx="127.078" ry="233.486" transform="rotate(-87.1715 115.929 -131.555)" fill="url(#paint3_linear_3385_23368)" fill-opacity="0.85"/>
+</g>
+<rect width="375" height="46" transform="matrix(1 0 0 -1 0 46)" fill="url(#paint4_linear_3385_23368)"/>
+</g>
+<defs>
+<filter id="filter0_f_3385_23368" x="-90.6883" y="-12.6071" width="278.447" height="278.447" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="2" result="effect1_foregroundBlur_3385_23368"/>
+</filter>
+<filter id="filter1_b_3385_23368" x="100" y="6" width="549" height="549" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="6"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_3385_23368"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_3385_23368" result="shape"/>
+</filter>
+<filter id="filter2_bf_3385_23368" x="-157.358" y="-299.008" width="546.575" height="334.906" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feGaussianBlur in="BackgroundImageFix" stdDeviation="14"/>
+<feComposite in2="SourceAlpha" operator="in" result="effect1_backgroundBlur_3385_23368"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_backgroundBlur_3385_23368" result="shape"/>
+<feGaussianBlur stdDeviation="20" result="effect2_foregroundBlur_3385_23368"/>
+</filter>
+<linearGradient id="paint0_linear_3385_23368" x1="493" y1="-605" x2="514.694" y2="228.605" gradientUnits="userSpaceOnUse">
+<stop stop-color="#EDFFFF"/>
+<stop offset="0.835448" stop-color="white"/>
+<stop offset="1" stop-color="#F4F5F7" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_3385_23368" x1="205.388" y1="30.8437" x2="177.991" y2="167.868" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.7"/>
+<stop offset="1" stop-color="#FEEEEC" stop-opacity="0.44"/>
+</linearGradient>
+<linearGradient id="paint2_linear_3385_23368" x1="420" y1="181.5" x2="112" y2="94.5" gradientUnits="userSpaceOnUse">
+<stop stop-color="#3EB1B0" stop-opacity="0.29"/>
+<stop offset="1" stop-color="white" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_3385_23368" x1="263.041" y1="-184.674" x2="9.08017" y2="-208.278" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0.2"/>
+<stop offset="1" stop-color="white" stop-opacity="0.8"/>
+</linearGradient>
+<linearGradient id="paint4_linear_3385_23368" x1="187.5" y1="0" x2="187.5" y2="46" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+<clipPath id="clip0_3385_23368">
+<rect width="375" height="220" fill="white"/>
+</clipPath>
+</defs>
+</svg>
