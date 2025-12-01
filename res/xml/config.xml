@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<widget android-versionCode="2025061701" id="com.chinatrust.mobilebank" ios-CFBundleIdentifier="com.chinatrust.mobilebank" ios-CFBundleVersion="2025061701" version="5.2.7" xmlns="http://www.w3.org/ns/widgets"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:cdv="http://cordova.apache.org/ns/1.0">
+    <feature name="File">
+        <param name="android-package" value="org.apache.cordova.file.FileUtils" />
+        <param name="onload" value="true" />
+    </feature>
+    <allow-navigation href="cdvfile:*" />
+    <feature name="Device">
+        <param name="android-package" value="org.apache.cordova.device.Device" />
+    </feature>
+    <feature name="LocationManager">
+        <param name="android-package" value="com.unarin.cordova.beacon.LocationManager" />
+    </feature>
+    <feature name="Base64ToGallery">
+        <param name="android-package" value="it.nexxa.base64ToGallery.Base64ToGallery" />
+    </feature>
+    <feature name="NativeSettings">
+        <param name="android-package" value="com.phonegap.plugins.nativesettings.NativeSettings" />
+    </feature>
+    <feature name="Permissions">
+        <param name="android-package" value="com.android.plugins.Permissions" />
+    </feature>
+    <feature name="AppAvailability">
+        <param name="android-package" value="com.ohh2ahh.appavailability.AppAvailability" />
+    </feature>
+    <feature name="AppInfo">
+        <param name="android-package" value="org.scriptotek.appinfo.AppInfo" />
+    </feature>
+    <feature name="Notification">
+        <param name="android-package" value="org.apache.cordova.dialogs.Notification" />
+    </feature>
+    <feature name="NativeStorage">
+        <param name="android-package" value="org.apache.cordova.nativestorage.NativeStorage" />
+    </feature>
+    <feature name="AppRate">
+        <param name="android-package" value="org.pushandplay.cordova.apprate.AppRate" />
+    </feature>
+    <feature name="Brightness">
+        <param name="android-package" value="org.apache.cordova.plugin.Brightness.BrightnessPlugin" />
+    </feature>
+    <feature name="Camera">
+        <param name="android-package" value="org.apache.cordova.camera.CameraLauncher" />
+    </feature>
+    <feature name="CameraPreview">
+        <param name="android-package" value="com.cordovaplugincamerapreview.CameraPreview" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="Contacts">
+        <param name="android-package" value="org.apache.cordova.contacts.ContactManager" />
+    </feature>
+    <feature name="LaunchMyApp">
+        <param name="android-package" value="nl.xservices.plugins.LaunchMyApp" />
+    </feature>
+    <feature name="Geolocation">
+        <param name="android-package" value="org.apache.cordova.geolocation.Geolocation" />
+    </feature>
+    <feature name="InAppBrowser">
+        <param name="android-package" value="org.apache.cordova.inappbrowser.InAppBrowser" />
+    </feature>
+    <feature name="Textocr">
+        <param name="android-package" value="com.neutrinos.ocrplugin.Textocr" />
+    </feature>
+    <feature name="NetworkStatus">
+        <param name="android-package" value="org.apache.cordova.networkinformation.NetworkManager" />
+    </feature>
+    <feature name="PrivacyScreenPlugin">
+        <param name="android-package" value="org.devgeeks.privacyscreen.PrivacyScreenPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="SpeechRecognition">
+        <param name="android-package" value="com.pbakondy.SpeechRecognition" />
+    </feature>
+    <feature name="SplashScreen">
+        <param name="android-package" value="org.apache.cordova.splashscreen.SplashScreen" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="StatusBar">
+        <param name="android-package" value="org.apache.cordova.statusbar.StatusBar" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="SocialSharing">
+        <param name="android-package" value="nl.xservices.plugins.SocialSharing" />
+    </feature>
+    <feature name="Arxan">
+        <param name="android-package" value="com.chinatrust.arxan.ArxanPlugin" />
+    </feature>
+    <feature name="CTBCDeviceUtil">
+        <param name="android-package" value="com.chinatrust.mobilebank.deviceutil.CTBCDeviceUtil" />
+    </feature>
+    <feature name="ZBarCDVPlugin">
+        <param name="android-package" value="com.citronium.zbarcdvplugin.ZBarCDVPlugin" />
+    </feature>
+    <feature name="LocalNotification">
+        <param name="android-package" value="de.appplant.cordova.plugin.localnotification.LocalNotification" />
+    </feature>
+    <feature name="Keyboard">
+        <param name="android-package" value="io.ionic.keyboard.IonicKeyboard" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="PushNotification">
+        <param name="android-package" value="com.adobe.phonegap.push.PushPlugin" />
+    </feature>
+    <feature name="Fido">
+        <param name="android-package" value="com.chinatrust.fido.FidoPlugin" />
+    </feature>
+    <feature name="GooglePay">
+        <param name="android-package" value="cordova.plugins.googlepay.GooglePay" />
+    </feature>
+    <feature name="SigningBoardPlugin">
+        <param name="android-package" value="com.ctbc.plugin.signing.SigningBoardPlugin" />
+    </feature>
+    <feature name="GTMPlugin">
+        <param name="android-package" value="com.ctbc.tw.plugin.gtm.GTMPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="MIDPlugin">
+        <param name="android-package" value="com.ctbc.tw.plugin.mid.MIDPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="SMSUserConsent">
+        <param name="android-package" value="com.ctbc.tw.plugin.smsuserconsent.SMSUserConsentPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="PinCheck">
+        <param name="android-package" value="cordova.plugin.pincheck.PinCheck" />
+    </feature>
+    <feature name="CordovaHttpPlugin">
+        <param name="android-package" value="com.silkimen.cordovahttp.CordovaHttpPlugin" />
+    </feature>
+    <feature name="MainPlugin">
+        <param name="android-package" value="com.ibm.tw.gbs.ixtein.MainPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="FileTransfer">
+        <param name="android-package" value="org.apache.cordova.filetransfer.FileTransfer" />
+    </feature>
+    <feature name="Vibration">
+        <param name="android-package" value="com.ctbc.tw.plugin.vibration.VibrationPlugin" />
+    </feature>
+    <feature name="Accelerometer">
+        <param name="android-package" value="org.apache.cordova.devicemotion.AccelListener" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="JOSEPlugin">
+        <param name="android-package" value="com.tw.ibm.plugins.jose.JOSEPlugin" />
+    </feature>
+    <feature name="XChatPlugin">
+        <param name="android-package" value="com.egoo.XChatPlugin" />
+        <param name="onload" value="true" />
+    </feature>
+    <feature name="PhoneCallTrap">
+        <param name="android-package" value="io.gvox.phonecalltrap.PhoneCallTrap" />
+    </feature>
+    <feature name="Zip">
+        <param name="android-package" value="org.apache.cordova.Zip" />
+    </feature>
+    <feature name="Diagnostic">
+        <param name="android-package" value="cordova.plugins.Diagnostic" />
+        <param name="onload" value="true" />
+    </feature>
+    <access origin="https://ssl.gstatic.com/accessibility/javascript/android/*" />
+    <feature name="MobileAccessibility">
+        <param name="android-package" value="com.phonegap.plugin.mobileaccessibility.MobileAccessibility" />
+    </feature>
+    <feature name="Chooser">
+        <param name="android-package" value="com.cyph.cordova.Chooser" />
+    </feature>
+    <name>EBMW</name>
+    <description>
+        <hook src="./hooks/ctbc-hook-ios-extension-settings/change_settings.js" type="after_prepare" />
+    </description>
+    <author email="developer@yourcompany.com" href="https://yourcompany.com"> Your Company Team </author>
+    <content src="index.html" />
+    <access origin="*" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+    <allow-intent href="tel:*" />
+    <allow-intent href="sms:*" />
+    <allow-intent href="mailto:*" />
+    <allow-intent href="geo:*" />
+    <hook src="./hooks/android-fix-package-name/fix-package.sh" type="before_prepare" />
+    <hook src="./hooks/android-fix-package-name/do-delete.sh" type="after_prepare" />
+    <edit-config file="app/src/main/AndroidManifest.xml" mode="overwrite" target="/manifest/uses-feature[@android:name='android.hardware.location.gps']">
+        <uses-feature android:name="android.hardware.location.gps" android:required="false" />
+    </edit-config>
+    <allow-intent href="market:*" />
+    <preference name="loglevel" value="DEBUG" />
+    <preference name="DisallowOverscroll" value="true" />
+    <preference name="Orientation" value="portrait" />
+    <preference name="cordova-custom-config-parse_unprefixed" value="true" />
+    <preference name="AndroidPersistentFileLocation" value="Compatibility" />
+    <preference name="AndroidInsecureFileModeEnabled" value="true" />
+    <preference name="AppendUserAgent" value="homebank" />
+    <preference name="serverUrl" value="https://eb.ctbcbank.com/IMP" />
+    <preference name="androidVersion" value="5.2.7" />
+    <preference name="iosVersion" value="5.2.7" />
+    <preference name="directUpdateTimeoutSec" value="90" />
+    <preference name="directUpdateUrl" value="https://mkt.ctbcbank.com/IMP/directupdate/download" />
+    <preference name="showZipExtractProgressBar" value="false" />
+    <preference name="android-minSdkVersion" value="26" />
+    <preference name="AndroidLaunchMode" value="singleTask" />
+    <preference name="loadUrlTimeoutValue" value="700000" />
+    <preference name="CustomURLSchemePluginClearsAndroidIntent" value="true" />
+    <preference name="com.unarin.cordova.beacon.android.altbeacon.BackgroundBetweenScanPeriod" value="20000" />
+    <preference name="com.unarin.cordova.beacon.android.altbeacon.BackgroundScanPeriod" value="10000" />
+    <preference name="android-targetSdkVersion" value="34" />
+    <preference name="AndroidXEnabled" value="true" />
+    <preference name="GradlePluginGoogleServicesEnabled" value="true" />
+    <preference name="android-buildToolsVersion" value="34" />
+    <preference name="StatusBarOverlaysWebView" value="false" />
+    <preference name="resizeOnFullScreen" value="false" />
+    <preference name="AndroidGradlePluginVersion" value="8.5.1" />
+    <preference name="GradleVersion" value="8.7" />
+    <preference name="AndroidGradlePluginGoogleServicesVersion" value="4.4.2" />
+</widget>

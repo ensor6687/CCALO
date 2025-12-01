@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/widget_layout_bg" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/widget_title_layout_bg" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip" android:paddingStart="4.0dip"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <ImageView android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@mipmap/icon" />
+        <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:id="@id/list_widget_title_text" android:layout_width="0.0dip" android:layout_height="wrap_content" android:text="@string/launcher_name" android:layout_weight="1.0" android:layout_marginStart="4.0dip"
+          xmlns:android="http://schemas.android.com/apk/res/android" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/widget_item" android:background="@drawable/barcode_layout_bg" android:paddingTop="4.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+      xmlns:android="http://schemas.android.com/apk/res/android">
+        <LinearLayout android:orientation="vertical" android:id="@id/widget_item_action0" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <ImageView android:id="@id/widget_item_image0" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="60.0dip" android:adjustViewBounds="false" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:gravity="center" android:layout_width="fill_parent" android:layout_height="20.0dip" android:text="@string/widget_button_label_0" android:textAlignment="center"
+              xmlns:android="http://schemas.android.com/apk/res/android" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/widget_item_action1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <ImageView android:id="@id/widget_item_image1" android:background="@android:color/transparent" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:gravity="center" android:layout_width="fill_parent" android:layout_height="20.0dip" android:text="@string/widget_button_label_1" android:textAlignment="center"
+              xmlns:android="http://schemas.android.com/apk/res/android" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/widget_item_action2" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <ImageView android:id="@id/widget_item_image2" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:gravity="center" android:layout_width="fill_parent" android:layout_height="20.0dip" android:text="@string/widget_button_label_2" android:textAlignment="center"
+              xmlns:android="http://schemas.android.com/apk/res/android" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/widget_item_action3" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_weight="1.0"
+          xmlns:android="http://schemas.android.com/apk/res/android">
+            <ImageView android:id="@id/widget_item_image3" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_weight="1.0" />
+            <TextView android:textSize="14.0sp" android:textColor="@android:color/black" android:gravity="center" android:layout_width="fill_parent" android:layout_height="20.0dip" android:text="@string/widget_button_label_3" android:textAlignment="center"
+              xmlns:android="http://schemas.android.com/apk/res/android" />
+        </LinearLayout>
+    </LinearLayout>
+    <RelativeLayout android:gravity="center" android:id="@id/widget_barcode_layout" android:background="@drawable/widget_barcode_layout_bg" android:paddingTop="2.0dip" android:paddingBottom="2.0dip" android:layout_width="fill_parent" android:layout_height="75.0dip" android:paddingStart="4.0dip">
+        <RelativeLayout android:id="@id/barcode_text_layout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentTop="true">
+            <TextView android:textColor="@android:color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dip" android:layout_marginTop="2.0dip" android:text="@string/widget_barcode_label" android:layout_alignParentLeft="true" />
+            <TextView android:textColor="@android:color/black" android:id="@id/barcode_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="2.0dip" android:text="" android:layout_alignParentTop="true" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <ImageView android:id="@id/barcode_iv" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="2.0dip" android:scaleType="centerCrop" android:adjustViewBounds="false" android:layout_below="@id/barcode_text_layout" />
+    </RelativeLayout>
+</LinearLayout>

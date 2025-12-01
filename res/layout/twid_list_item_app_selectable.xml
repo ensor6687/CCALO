@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/twid_bg_item_background_selectable" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/twid_padding_content" android:paddingTop="5.0dip" android:paddingRight="@dimen/twid_padding_content" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:paddingStart="@dimen/twid_padding_content" android:paddingEnd="@dimen/twid_padding_content">
+        <ImageView android:id="@android:id/icon" android:layout_width="72.0dip" android:layout_height="72.0dip" />
+        <TextView android:textAppearance="?android:textAppearanceMedium" android:layout_gravity="center_vertical" android:id="@android:id/text1" android:layout_width="0.0dip" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_weight="1.0" android:layout_marginStart="8.0dip" android:layout_marginEnd="8.0dip" />
+        <ImageView android:layout_gravity="center_vertical" android:background="@drawable/twid_ic_next_centered" android:layout_width="@dimen/twid_icon_size" android:layout_height="@dimen/twid_icon_size" />
+    </LinearLayout>
+</FrameLayout>

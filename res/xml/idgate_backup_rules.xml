@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="file" path="IDGate" />
+    <exclude domain="file" path="TWCA" />
+    <exclude domain="sharedpref" path="CTBC_FIDO.xml" />
+    <exclude domain="file" path="instant-run" />
+    <exclude domain="file" path="db_key.sec" />
+    <exclude domain="file" path="db_data_key.sec" />
+    <exclude domain="file" path="key4.db" />
+    <exclude domain="file" path="cert9.db" />
+    <exclude domain="file" path="Kauth" />
+    <exclude domain="database" path="gotrust_asm.db" />
+    <exclude domain="sharedpref" path="gotrust_pref.xml" />
+</full-backup-content>
