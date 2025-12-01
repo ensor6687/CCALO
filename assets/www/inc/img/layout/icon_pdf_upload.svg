@@ -1,0 +1,17 @@
+<svg width="200" height="200" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M40 27.033C40 23.1488 43.1488 20 47.033 20H134.066L166.414 54.0074C167.658 55.3148 168.352 57.0502 168.352 58.8547V172.967C168.352 176.851 165.203 180 161.319 180H47.033C43.1488 180 40 176.851 40 172.967V27.033Z" fill="url(#paint0_linear_12435_86064)"/>
+<path d="M134.062 49.011V20L168.348 56.044H141.095C137.211 56.044 134.062 52.8952 134.062 49.011Z" fill="#E3E3E3"/>
+<rect x="59.3438" y="37.582" width="72.0879" height="5.27472" fill="#E3E3E3"/>
+<rect x="59.3438" y="53.4062" width="72.0879" height="5.27472" fill="#E3E3E3"/>
+<rect x="59.3438" y="69.2305" width="72.0879" height="5.27472" fill="#E3E3E3"/>
+<rect x="59.3438" y="85.0547" width="72.0879" height="5.27472" fill="#E3E3E3"/>
+<rect x="59.3438" y="100.879" width="72.0879" height="5.27472" fill="#E3E3E3"/>
+<circle cx="100" cy="157" r="23" fill="#FFF4CC"/>
+<path d="M89.6484 158.15L95.1938 163.695C95.6218 164.123 96.3178 164.116 96.737 163.679L109.773 150.1" stroke="#FEC602" stroke-width="6.48182" stroke-linecap="round"/>
+<defs>
+<linearGradient id="paint0_linear_12435_86064" x1="104.176" y1="20" x2="104.176" y2="180" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F5F5F5"/>
+<stop offset="1" stop-color="#F5F5F5" stop-opacity="0"/>
+</linearGradient>
+</defs>
+</svg>

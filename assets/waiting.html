@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta content="user-scalable=0;" name="viewport"/>
+        <style>
+            #header
+            {
+                position: absolute;
+                text-align: center;
+                width: 100%;
+                height: 100px;
+                top: 30%;
+            }
+            #footer
+            {
+                position: absolute;
+                width: 100%;
+                bottom: 0px;
+            }
+        </style>
+
+        <script type="text/javascript">
+	        function setTitle(title)
+            {
+                var info = document.querySelector('#infotext');
+                info.innerHTML = title;
+            }
+        </script>
+
+    </head>
+    
+    <body style="background-color:#4E4C4B;padding:0;margin:0">
+        <div id="header">
+            <font color="white" style="font-size:64px" id="infotext">正在为您转接人工客服</br>请耐心等待...</font><br/>
+            <font color="black" style="font-size:48px;TEXT-DECORATION:underline" onclick="window.AndroidWebView.xchat('abandon');">放弃排队</font>
+        </div>
+        <div id="footer">
+            <img src="waiting.jpg" style="width:100%; pointer-events:none;">
+        </div>
+    </body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <meta content="width=device-width,initial-scale=1" name="viewport">
+    <!-- disables pinch-scaling of the webview, so that gestures only do what they're supposed to -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"/>
+
+    <title></title>
+
+    <script>  
+        setTimeout("changeState()",5000 );  
+        function changeState(){  
+            var myDiv = document.getElementById("info-text");
+            if(myDiv.style.display != "none") {
+                myDiv.innerHTML =  "請嘗試避開白色背景，並對齊框線掃描，避免反光，鏡頭擦亮！小B即將出現~~";
+            }
+        }  
+    </script>
+    <link rel="stylesheet" href="css/default.css">
+</head>
+
+<body>
+    <!-- Header -->
+        <div class="container_header simple">
+                <a class="header-left-icon"  href="javascript: World.finish();"  >
+                        <img src="assets/back.svg">
+                    </a>
+                <h1 class="page_title">AR掃描</h1>
+         </div>
+         <div id="info-text">請將您的My Way簽帳金融卡，對齊框線掃描，將出現您專屬的互動服務喔！ </div>
+<!-- snapContainer 是3D貼圖區塊請勿刪除 -->
+<div id="tipcontainer"></div>
+<div id="snapContainer"></div>
+<div id="loading"><img src="assets/icon.png" style="vertical-align: middle;"><span class="dlinfo">正在下載，請耐心等候</span><img src="assets/ajax-loader.gif" style="margin-top: 20px;width: 225px;"></div>
+<!-- hidden video  -->
+    <video id="video" style="display: none;"   muted  > 
+        <source src="" type='video/mp4;codecs="avc1.42E01E"' />
+    </video>
+    <canvas width="500" height="1000"  style="display: none;" id="buffer"></canvas>
+<!-- real show -->
+<div class="vcontent" style="z-index: 999;" id="vtip-con"></div>
+<div class="vcontent">
+<canvas width="500" height="500" id="output"  ></canvas>
+</div>
+<div class="modal fade modal_notice2" tabindex="-1" id="dialogO" role="dialog">
+    <div class="modal-vertical-middle">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title ct"><i18n translate="application_qu001.00004041">確認訊息</i18n></h4>
+                </div>
+                <div class="modal-body">
+                    <p>請問是否下載素材?</i18n></p>
+                </div>
+                <div class="modal-footer">
+                    <div class="btn-group btn-group-justified">
+                        <a href="javascript: World.finish();" class="btn  cancel" data-dismiss="modal">取消</i18n></a>
+                        <a href="javascript: World.startDownload();" class="btn btn-success" data-dismiss="modal">確認</i18n></a>
+                    </div>
+                </div>
+            </div>
+            <!-- /.modal-content -->
+        </div>
+        <!-- /.modal-dialog -->
+    </div>
+</div>
+</body>
+</html>
+  <script src="js/imageontarget.js"></script>
+

@@ -1,0 +1,19 @@
+<svg width="25" height="24" viewBox="0 0 25 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="3.25" y="1.80005" width="15" height="18.8411" rx="1" fill="#EFFFFE" stroke="#009891" stroke-width="2"/>
+<mask id="mask0_9254_4394" style="mask-type:alpha" maskUnits="userSpaceOnUse" x="3" y="2" width="15" height="19">
+<path d="M3.55371 3.25225C3.55371 2.5895 4.09097 2.05225 4.75371 2.05225H16.5882C17.2509 2.05225 17.7882 2.5895 17.7882 3.25225V18.9741C17.7882 19.6369 17.2509 20.1741 16.5882 20.1741H4.75371C4.09097 20.1741 3.55371 19.6369 3.55371 18.9741V3.25225Z" fill="#EFFFFE"/>
+</mask>
+<g mask="url(#mask0_9254_4394)">
+<ellipse cx="13.7939" cy="20.1716" rx="9.5625" ry="8.6838" fill="#C9EBE9"/>
+</g>
+<rect x="3.25" y="1.80005" width="15" height="18.8411" rx="1" stroke="#009891" stroke-width="2"/>
+<rect x="10.749" y="4.80786" width="5.66667" height="1.2" rx="0.6" fill="#009891"/>
+<rect x="10.749" y="7" width="4.25" height="1.2" rx="0.6" fill="#009891"/>
+<path d="M9.0502 7.19897C9.0502 5.54012 5.9502 5.54012 5.9502 7.19897C5.9502 8.85782 9.0502 8.30487 9.0502 9.68724C9.0502 11.3461 5.9502 11.3461 5.9502 9.68724" stroke="#009891" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="7.32559" y1="4.6" x2="7.32559" y2="5.5328" stroke="#009891" stroke-width="1.2" stroke-linecap="round"/>
+<line x1="7.32559" y1="10.9984" x2="7.32559" y2="11.9312" stroke="#009891" stroke-width="1.2" stroke-linecap="round"/>
+<circle cx="17.337" cy="15.087" r="5.48699" fill="#EFFFFE" stroke="#009891" stroke-width="1.2"/>
+<path d="M18.1481 20.5649C16.7084 19.8545 16.1191 18.8146 16.1191 17.1467C16.1191 14.7763 18.1099 12.8547 20.5656 12.8547C21.6406 12.8547 21.8431 13.4593 22.6119 14.0721C23.0162 16.9929 19.3608 19.8624 18.1481 20.5649Z" fill="#C9EBE9"/>
+<circle cx="17.337" cy="15.087" r="5.08699" stroke="#009891" stroke-width="2"/>
+<path d="M20.1768 19.7537L22.2058 23.0001" stroke="#009891" stroke-width="2" stroke-linecap="round"/>
+</svg>

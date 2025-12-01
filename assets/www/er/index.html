@@ -1,0 +1,104 @@
+<!DOCTYPE HTML>
+<html>
+
+<head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+ 
+    <!-- disables pinch-scaling of the webview, so that gestures only do what they're supposed to -->
+    <meta name="viewport" content="initial-scale=1, width=device-width,maximum-scale=1.0, height=device-height, viewport-fit=cover"/>
+
+    <title></title>
+
+    <link rel="stylesheet" href="css/default.css">
+</head>
+
+<body >
+    <div class="top-padding"></div>
+    <div class="container_header simple">
+           
+            <a class="header-left-icon"  href="javascript: World.finish();"  >
+                    <img src="assets/back.svg">
+                </a>
+            <h1 class="page_title">掃描價格試算匯率</h1>
+     </div>
+    <div id="step1" >
+    <div id ="tCon"><div class="cbtxt" onclick="World.callConfirm();">請對準欲試算的價格標籤 <img src="assets/qicon.svg" style="width: 17px;vertical-align: text-top;"></div></div>
+    <div id ="bCon"><div class="cdtxt" id="tiptxt"></div></div>
+    <div id = "cCon"><div id="div1"><div class="icon" id="plus"></div></div></div>
+    <div id="confirmbtn"><a href = "javascript:World.recognize();" class="abtn">確認掃描</a></div>
+    <div class="modal fade modal_notice2" tabindex="-1" id="dialogO" role="dialog">
+        <div class="modal-vertical-middle" onclick="World.closeModal();">
+            <div class="modal-dialog" role="document">
+                <div class="modal-content">
+                    <img src="assets/closebtn.png" class="closebtn" onclick="World.closeModal();" >
+                    <div class="modal-header">
+                        <h4 class="modal-title ct"><i18n translate="application_qu001.00004041">注意事項</i18n></h4>
+                    </div>
+                    <div class="modal-body" id="infotxt">
+                        
+                    </div>
+                    
+                </div>
+                <!-- /.modal-content -->
+            </div>
+            <!-- /.modal-dialog -->
+        </div>
+    </div>
+    </div>
+    <div id="step2"  style="display: none;">
+        <div class="step2Con">
+                    <img src="assets/closebtn.png" class="backStep" style="padding-top:20px;" onclick="World.showStepStart();" >
+        
+                <div class="extxt" id="ncc">參考即期買匯<br>1JPY = 0.2909 TWD</div>
+                <div class="roundbtn" id="rateCon"><div class="halfCon" id="showModal"><img src="assets/jp.png" id="flag" style=" height: 18px;padding-right: 10px;vertical-align: text-top;"><div id="cname">日圓</div><div id="triangle" class="triMark"></div></div>
+                <input id="rateInput" type="tel" class="inputNumber" oninput="if(value.length>8)value=value.slice(0,8)"  ></div>
+                <div class="inputError" id="er1"></div>
+                <div class="chtxt">換</div>
+                <div class="roundbtnfalse"><div class="halfCon"><img src="assets/tw.png" style="height: 18px; padding-right: 10px;vertical-align: text-top;">新台幣</div>
+                <div type="number" id="resultInput" class="chNumber">—</div></div>
+                <div class="chtip" id="udate">更新時間:2020/08/08 18:18:18</div>
+                <div class="footer" id="hkb"><div class="btngrp"><input type="button" id="toPay" value=""><input type="button" value="看刷卡優惠" id="todiscount" style="margin-left:10px;"></div>非掃描試算支援幣別?點我回 <a href="javascript:World.gotoCAL();">匯率試算</a></div>
+        
+        </div>
+
+
+    </div>
+    <div id="step3" style="display: none;">        <div class="step3Con">
+
+        <img src="assets/oto.png"  style="width: 150px;height: 150px;padding-top: 80px;" >
+        <div class="intip">很抱歉，小Ｂ掃不到資訊！</div>
+        <div id="noResult" class="intip" style="padding: 0px 30px;text-align: left; margin: 12px 0;line-height: 22px;">目前小Ｂ只看得懂美金、日圓、人民幣和韓圜！若非以上幣別，可前往匯率試算，直接輸入金額幫你試算。</div>
+        <div class="middlebar"><div class="btngrp"><input type="button" value="再掃一次" onclick="World.showStepStart();"><input type="button" value="前往匯率試算" onclick="World.gotoCAL();" style="margin-left:10px;"></div></div>
+       
+       </div>
+    </div>
+    <div id="selectBox" style="display: none;">
+        <div class="inBox">
+            <div class="inbox-item btactive" id="JPY"><img src="assets/jp.png" id="flag" style=" width: 26px; padding-right: 10px; vertical-align: text-top; "><span id="cname">日圓</span></div>
+            <div class="inbox-item" id="USD"><img src="assets/us.png" id="flag" style=" width: 26px; padding-right: 10px; vertical-align: text-top; "><span id="cname">美元</span></div>
+            <div class="inbox-item" id="CNY"><img src="assets/ch.png" id="flag" style=" width: 26px; padding-right: 10px; vertical-align: text-top; "><span id="cname">人民幣</span></div>
+            <div class="inbox-item" id="KRW"><img src="assets/kr.png" id="flag" style=" width: 26px; padding-right: 10px; vertical-align: text-top; "><span id="cname">韓圜</span></div>
+        </div>
+        </div>
+    </div>
+    <div id="debug"></div>
+    <div id="loading" class="loading-all">
+    <div  class="loading-all-content">
+        <div class="loading">
+            <div class="content">
+                <div class="circle-spinner">
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                    <div></div>
+                </div></div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

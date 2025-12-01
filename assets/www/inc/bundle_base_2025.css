@@ -1,0 +1,75 @@
+.vi-floating-shortcut {
+  z-index: 1000; }
+  .vi-floating-shortcut.vi-sp .vi-shortcut-menu .vi-shortcut-title .vi-shortcut-title-area {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: flex-start; }
+  .vi-floating-shortcut.vi-sp .vi-shortcut-menu .vi-shortcut-btn-group {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: flex-end; }
+    .vi-floating-shortcut.vi-sp .vi-shortcut-menu .vi-shortcut-btn-group button {
+      padding: 0; }
+
+#footer .modal-footer,
+#footer .form-group {
+  margin-bottom: var(--sab) !important; }
+
+.vi-page-footer {
+  padding-bottom: calc(12px + var(--sab)); }
+
+.vi-list.vi-list-nowrap .vi-list-item {
+  flex-wrap: nowrap; }
+  .vi-list.vi-list-nowrap .vi-list-item .vi-list-lt {
+    -webkit-flex: auto;
+    flex: auto; }
+
+.icon-result-state-ok {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTciIHZpZXdCb3g9IjAgMCAxNiAxNyIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iOCIgY3k9IjguNSIgcj0iNyIgZmlsbD0iIzIxOTQxRCIvPgo8cGF0aCBkPSJNNSA4Ljc1TDcuMDg2OTYgMTAuNUwxMSA2LjUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPC9zdmc+Cg==); }
+
+.icon-result-state-error {
+  background-image: url(data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMTYiIGhlaWdodD0iMTYiIHZpZXdCb3g9IjAgMCAxNiAxNiIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPGNpcmNsZSBjeD0iNy45OTk3OCIgY3k9IjcuOTk5NzgiIHI9IjcuMTExMTEiIGZpbGw9IiNGRjU0NDEiLz4KPHJlY3QgeD0iNy4xMTEzMyIgeT0iMy41NTU2NiIgd2lkdGg9IjEuNzc3NzgiIGhlaWdodD0iNi4yMjIyMiIgcng9IjAuODg4ODg5IiBmaWxsPSJ3aGl0ZSIvPgo8cmVjdCB4PSI3LjExMTMzIiB5PSIxMC42NjciIHdpZHRoPSIxLjc3Nzc4IiBoZWlnaHQ9IjEuNzc3NzgiIHJ4PSIwLjg4ODg4OSIgZmlsbD0id2hpdGUiLz4KPC9zdmc+Cg==); }
+
+.vi-btn-status {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 21px;
+  border-radius: 6px;
+  border: 1px solid #C0C0C0;
+  background: #FFF;
+  padding: 8px;
+  height: 37px; }
+  .vi-btn-status + .vi-btn-status {
+    margin-left: 8px; }
+  .vi-btn-status.is-active {
+    border: 1px solid #C9EBE9;
+    background: #EFFFFE; }
+
+.vi-ticket-content {
+  display: grid;
+  grid-auto-flow: column;
+  column-gap: 32px;
+  align-items: center; }
+
+.vi-ticket-tit {
+  text-overflow: ellipsis;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2; }
+
+.vi-card.vi-has-tag {
+  position: relative;
+  overflow: hidden; }
+
+.vi-tag-pending {
+  display: inline-flex;
+  position: absolute;
+  top: 0;
+  left: 0;
+  padding: 2px 8px;
+  border-radius: 12px 0px;
+  background: #FFF8F0;
+  box-shadow: 1px 1px 2px 0px rgba(0, 0, 0, 0.25);
+  color: #986744;
+  font-size: 13px; }
