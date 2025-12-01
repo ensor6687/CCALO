@@ -1,0 +1,8 @@
+package com.twca.android.concurrent;
+
+import com.twca.twid.cert.h;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes3.dex */
+public interface a<THolder> {
+    int a(h.a aVar);
+}

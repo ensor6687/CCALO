@@ -1,0 +1,58 @@
+package me.leolin.shortcutbadger.impl;
+
+import android.content.ComponentName;
+import android.content.Context;
+import android.content.Intent;
+import android.net.Uri;
+import android.os.Bundle;
+import java.util.Collections;
+import java.util.List;
+import me.leolin.shortcutbadger.Badger;
+import me.leolin.shortcutbadger.ShortcutBadgeException;
+import me.leolin.shortcutbadger.util.BroadcastHelper;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes.dex */
+public class OPPOHomeBader implements Badger {
+    private static final String INTENT_ACTION = "com.oppo.unsettledevent";
+    private static final String INTENT_EXTRA_BADGEUPGRADE_COUNT = "app_badge_count";
+    private static final String INTENT_EXTRA_BADGE_COUNT = "number";
+    private static final String INTENT_EXTRA_BADGE_UPGRADENUMBER = "upgradeNumber";
+    private static final String INTENT_EXTRA_PACKAGENAME = "pakeageName";
+    private static final String PROVIDER_CONTENT_URI = "content://com.android.badge/badge";
+    private int mCurrentTotalCount = -1;
+
+    @Override // me.leolin.shortcutbadger.Badger
+    public void executeBadge(Context context, ComponentName componentName, int i) throws ShortcutBadgeException {
+        if (this.mCurrentTotalCount == i) {
+            return;
+        }
+        this.mCurrentTotalCount = i;
+        executeBadgeByContentProvider(context, i);
+    }
+
+    @Override // me.leolin.shortcutbadger.Badger
+    public List<String> getSupportLaunchers() {
+        return Collections.singletonList("com.oppo.launcher");
+    }
+
+    private void executeBadgeByBroadcast(Context context, ComponentName componentName, int i) throws ShortcutBadgeException {
+        if (i == 0) {
+            i = -1;
+        }
+        Intent intent = new Intent(INTENT_ACTION);
+        intent.putExtra(INTENT_EXTRA_PACKAGENAME, componentName.getPackageName());
+        intent.putExtra(INTENT_EXTRA_BADGE_COUNT, i);
+        intent.putExtra(INTENT_EXTRA_BADGE_UPGRADENUMBER, i);
+        if (BroadcastHelper.canResolveBroadcast(context, intent)) {
+            context.sendBroadcast(intent);
+            return;
+        }
+        throw new ShortcutBadgeException("unable to resolve intent: " + intent.toString());
+    }
+
+    private void executeBadgeByContentProvider(Context context, int i) throws ShortcutBadgeException {
+        Bundle bundle = new Bundle();
+        bundle.putInt(INTENT_EXTRA_BADGEUPGRADE_COUNT, i);
+        context.getContentResolver().call(Uri.parse(PROVIDER_CONTENT_URI), "setAppBadgeCount", (String) null, bundle);
+    }
+}

@@ -1,0 +1,30 @@
+package org.spongycastle.dvcs;
+
+import org.spongycastle.asn1.x509.DigestInfo;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes2.dex */
+public class MessageImprint {
+    private final DigestInfo messageImprint;
+
+    public MessageImprint(DigestInfo digestInfo) {
+        this.messageImprint = digestInfo;
+    }
+
+    public DigestInfo toASN1Structure() {
+        return this.messageImprint;
+    }
+
+    public boolean equals(Object obj) {
+        if (obj == this) {
+            return true;
+        }
+        if (obj instanceof MessageImprint) {
+            return this.messageImprint.equals(((MessageImprint) obj).messageImprint);
+        }
+        return false;
+    }
+
+    public int hashCode() {
+        return this.messageImprint.hashCode();
+    }
+}

@@ -1,0 +1,99 @@
+package com.google.android.gms.internal.measurement;
+
+import com.google.android.gms.internal.measurement.zzik;
+import com.google.android.gms.internal.measurement.zzil;
+import java.io.IOException;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.List;
+
+/* compiled from: com.google.android.gms:play-services-measurement-base@@21.0.0 */
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes.dex */
+public abstract class zzil<MessageType extends zzil<MessageType, BuilderType>, BuilderType extends zzik<MessageType, BuilderType>> implements zzlj {
+    protected int zzb = 0;
+
+    protected static void zzbw(Iterable iterable, List list) {
+        zzkk.zze(iterable);
+        if (iterable instanceof zzkr) {
+            List listZzh = ((zzkr) iterable).zzh();
+            zzkr zzkrVar = (zzkr) list;
+            int size = list.size();
+            for (Object obj : listZzh) {
+                if (obj == null) {
+                    String str = "Element at index " + (zzkrVar.size() - size) + " is null.";
+                    int size2 = zzkrVar.size();
+                    while (true) {
+                        size2--;
+                        if (size2 < size) {
+                            throw new NullPointerException(str);
+                        }
+                        zzkrVar.remove(size2);
+                    }
+                } else if (obj instanceof zzjb) {
+                    zzkrVar.zzi((zzjb) obj);
+                } else {
+                    zzkrVar.add((String) obj);
+                }
+            }
+            return;
+        }
+        if (iterable instanceof zzlq) {
+            list.addAll((Collection) iterable);
+            return;
+        }
+        if ((list instanceof ArrayList) && (iterable instanceof Collection)) {
+            ((ArrayList) list).ensureCapacity(list.size() + ((Collection) iterable).size());
+        }
+        int size3 = list.size();
+        for (Object obj2 : iterable) {
+            if (obj2 == null) {
+                String str2 = "Element at index " + (list.size() - size3) + " is null.";
+                int size4 = list.size();
+                while (true) {
+                    size4--;
+                    if (size4 < size3) {
+                        throw new NullPointerException(str2);
+                    }
+                    list.remove(size4);
+                }
+            } else {
+                list.add(obj2);
+            }
+        }
+    }
+
+    int zzbu() {
+        throw null;
+    }
+
+    @Override // com.google.android.gms.internal.measurement.zzlj
+    public final zzjb zzbv() {
+        try {
+            int iZzbz = zzbz();
+            zzjb zzjbVar = zzjb.zzb;
+            byte[] bArr = new byte[iZzbz];
+            zzjj zzjjVarZzC = zzjj.zzC(bArr);
+            zzbN(zzjjVarZzC);
+            zzjjVarZzC.zzD();
+            return new zziy(bArr);
+        } catch (IOException e) {
+            throw new RuntimeException("Serializing " + getClass().getName() + " to a ByteString threw an IOException (should never happen).", e);
+        }
+    }
+
+    void zzbx(int i) {
+        throw null;
+    }
+
+    public final byte[] zzby() {
+        try {
+            byte[] bArr = new byte[zzbz()];
+            zzjj zzjjVarZzC = zzjj.zzC(bArr);
+            zzbN(zzjjVarZzC);
+            zzjjVarZzC.zzD();
+            return bArr;
+        } catch (IOException e) {
+            throw new RuntimeException("Serializing " + getClass().getName() + " to a byte array threw an IOException (should never happen).", e);
+        }
+    }
+}

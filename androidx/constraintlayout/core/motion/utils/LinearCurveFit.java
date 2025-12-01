@@ -1,0 +1,380 @@
+package androidx.constraintlayout.core.motion.utils;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes.dex */
+public class LinearCurveFit extends CurveFit {
+    private static final String TAG = "LinearCurveFit";
+    private boolean mExtrapolate = true;
+    double[] mSlopeTemp;
+    private double[] mT;
+    private double mTotalLength;
+    private double[][] mY;
+
+    public LinearCurveFit(double[] dArr, double[][] dArr2) {
+        this.mTotalLength = Double.NaN;
+        int length = dArr.length;
+        int length2 = dArr2[0].length;
+        this.mSlopeTemp = new double[length2];
+        this.mT = dArr;
+        this.mY = dArr2;
+        if (length2 > 2) {
+            int i = 0;
+            double d = 0.0d;
+            while (i < dArr.length) {
+                double d2 = dArr2[i][0];
+                if (i > 0) {
+                    Math.hypot(d2 - d, d2 - d);
+                }
+                i++;
+                d = d2;
+            }
+            this.mTotalLength = 0.0d;
+        }
+    }
+
+    private double getLength2D(double d) {
+        if (Double.isNaN(this.mTotalLength)) {
+            return 0.0d;
+        }
+        double[] dArr = this.mT;
+        int length = dArr.length;
+        if (d <= dArr[0]) {
+            return 0.0d;
+        }
+        int i = length - 1;
+        if (d >= dArr[i]) {
+            return this.mTotalLength;
+        }
+        double dHypot = 0.0d;
+        double d2 = 0.0d;
+        double d3 = 0.0d;
+        int i2 = 0;
+        while (i2 < i) {
+            double[] dArr2 = this.mY[i2];
+            double d4 = dArr2[0];
+            double d5 = dArr2[1];
+            if (i2 > 0) {
+                dHypot += Math.hypot(d4 - d2, d5 - d3);
+            }
+            double[] dArr3 = this.mT;
+            double d6 = dArr3[i2];
+            if (d == d6) {
+                return dHypot;
+            }
+            int i3 = i2 + 1;
+            double d7 = dArr3[i3];
+            if (d < d7) {
+                double d8 = (d - d6) / (d7 - d6);
+                double[][] dArr4 = this.mY;
+                double[] dArr5 = dArr4[i2];
+                double d9 = dArr5[0];
+                double[] dArr6 = dArr4[i3];
+                double d10 = dArr6[0];
+                double d11 = dArr5[1];
+                double d12 = dArr6[1];
+                double d13 = 1.0d - d8;
+                return dHypot + Math.hypot(d5 - ((d11 * d13) + (d12 * d8)), d4 - ((d9 * d13) + (d10 * d8)));
+            }
+            i2 = i3;
+            d2 = d4;
+            d3 = d5;
+        }
+        return 0.0d;
+    }
+
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    public void getPos(double d, double[] dArr) {
+        double[] dArr2 = this.mT;
+        int length = dArr2.length;
+        int i = 0;
+        int length2 = this.mY[0].length;
+        if (this.mExtrapolate) {
+            double d2 = dArr2[0];
+            if (d <= d2) {
+                getSlope(d2, this.mSlopeTemp);
+                for (int i2 = 0; i2 < length2; i2++) {
+                    dArr[i2] = this.mY[0][i2] + ((d - this.mT[0]) * this.mSlopeTemp[i2]);
+                }
+                return;
+            }
+            int i3 = length - 1;
+            double d3 = dArr2[i3];
+            if (d >= d3) {
+                getSlope(d3, this.mSlopeTemp);
+                while (i < length2) {
+                    dArr[i] = this.mY[i3][i] + ((d - this.mT[i3]) * this.mSlopeTemp[i]);
+                    i++;
+                }
+                return;
+            }
+        } else {
+            if (d <= dArr2[0]) {
+                for (int i4 = 0; i4 < length2; i4++) {
+                    dArr[i4] = this.mY[0][i4];
+                }
+                return;
+            }
+            int i5 = length - 1;
+            if (d >= dArr2[i5]) {
+                while (i < length2) {
+                    dArr[i] = this.mY[i5][i];
+                    i++;
+                }
+                return;
+            }
+        }
+        int i6 = 0;
+        while (i6 < length - 1) {
+            if (d == this.mT[i6]) {
+                for (int i7 = 0; i7 < length2; i7++) {
+                    dArr[i7] = this.mY[i6][i7];
+                }
+            }
+            double[] dArr3 = this.mT;
+            int i8 = i6 + 1;
+            double d4 = dArr3[i8];
+            if (d < d4) {
+                double d5 = dArr3[i6];
+                double d6 = (d - d5) / (d4 - d5);
+                while (i < length2) {
+                    double[][] dArr4 = this.mY;
+                    dArr[i] = (dArr4[i6][i] * (1.0d - d6)) + (dArr4[i8][i] * d6);
+                    i++;
+                }
+                return;
+            }
+            i6 = i8;
+        }
+    }
+
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    public void getPos(double d, float[] fArr) {
+        double[] dArr = this.mT;
+        int length = dArr.length;
+        int i = 0;
+        int length2 = this.mY[0].length;
+        if (this.mExtrapolate) {
+            double d2 = dArr[0];
+            if (d <= d2) {
+                getSlope(d2, this.mSlopeTemp);
+                for (int i2 = 0; i2 < length2; i2++) {
+                    fArr[i2] = (float) (this.mY[0][i2] + ((d - this.mT[0]) * this.mSlopeTemp[i2]));
+                }
+                return;
+            }
+            int i3 = length - 1;
+            double d3 = dArr[i3];
+            if (d >= d3) {
+                getSlope(d3, this.mSlopeTemp);
+                while (i < length2) {
+                    fArr[i] = (float) (this.mY[i3][i] + ((d - this.mT[i3]) * this.mSlopeTemp[i]));
+                    i++;
+                }
+                return;
+            }
+        } else {
+            if (d <= dArr[0]) {
+                for (int i4 = 0; i4 < length2; i4++) {
+                    fArr[i4] = (float) this.mY[0][i4];
+                }
+                return;
+            }
+            int i5 = length - 1;
+            if (d >= dArr[i5]) {
+                while (i < length2) {
+                    fArr[i] = (float) this.mY[i5][i];
+                    i++;
+                }
+                return;
+            }
+        }
+        int i6 = 0;
+        while (i6 < length - 1) {
+            if (d == this.mT[i6]) {
+                for (int i7 = 0; i7 < length2; i7++) {
+                    fArr[i7] = (float) this.mY[i6][i7];
+                }
+            }
+            double[] dArr2 = this.mT;
+            int i8 = i6 + 1;
+            double d4 = dArr2[i8];
+            if (d < d4) {
+                double d5 = dArr2[i6];
+                double d6 = (d - d5) / (d4 - d5);
+                while (i < length2) {
+                    double[][] dArr3 = this.mY;
+                    fArr[i] = (float) ((dArr3[i6][i] * (1.0d - d6)) + (dArr3[i8][i] * d6));
+                    i++;
+                }
+                return;
+            }
+            i6 = i8;
+        }
+    }
+
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    public double getPos(double d, int i) {
+        double d2;
+        double d3;
+        double slope;
+        double[] dArr = this.mT;
+        int length = dArr.length;
+        int i2 = 0;
+        if (this.mExtrapolate) {
+            double d4 = dArr[0];
+            if (d <= d4) {
+                d2 = this.mY[0][i];
+                d3 = d - d4;
+                slope = getSlope(d4, i);
+            } else {
+                int i3 = length - 1;
+                double d5 = dArr[i3];
+                if (d >= d5) {
+                    d2 = this.mY[i3][i];
+                    d3 = d - d5;
+                    slope = getSlope(d5, i);
+                }
+            }
+            return d2 + (d3 * slope);
+        }
+        if (d <= dArr[0]) {
+            return this.mY[0][i];
+        }
+        int i4 = length - 1;
+        if (d >= dArr[i4]) {
+            return this.mY[i4][i];
+        }
+        while (i2 < length - 1) {
+            double[] dArr2 = this.mT;
+            double d6 = dArr2[i2];
+            if (d == d6) {
+                return this.mY[i2][i];
+            }
+            int i5 = i2 + 1;
+            double d7 = dArr2[i5];
+            if (d < d7) {
+                double d8 = (d - d6) / (d7 - d6);
+                double[][] dArr3 = this.mY;
+                return (dArr3[i2][i] * (1.0d - d8)) + (dArr3[i5][i] * d8);
+            }
+            i2 = i5;
+        }
+        return 0.0d;
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:4:0x000f A[PHI: r3
+  0x000f: PHI (r3v2 double) = (r3v0 double), (r3v1 double) binds: [B:3:0x000d, B:15:0x003d] A[DONT_GENERATE, DONT_INLINE]] */
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public void getSlope(double r11, double[] r13) {
+        /*
+            r10 = this;
+            double[] r1 = r10.mT
+            int r2 = r1.length
+            double[][] r0 = r10.mY
+            r6 = 0
+            r0 = r0[r6]
+            int r5 = r0.length
+            r3 = r1[r6]
+            int r0 = (r11 > r3 ? 1 : (r11 == r3 ? 0 : -1))
+            if (r0 > 0) goto L37
+        Lf:
+            r11 = r3
+        L10:
+            r4 = r6
+        L11:
+            int r0 = r2 + (-1)
+            if (r4 >= r0) goto L40
+            double[] r1 = r10.mT
+            int r9 = r4 + 1
+            r7 = r1[r9]
+            int r0 = (r11 > r7 ? 1 : (r11 == r7 ? 0 : -1))
+            if (r0 > 0) goto L35
+            r0 = r1[r4]
+            double r7 = r7 - r0
+        L22:
+            if (r6 >= r5) goto L40
+            double[][] r1 = r10.mY
+            r0 = r1[r4]
+            r2 = r0[r6]
+            r0 = r1[r9]
+            r0 = r0[r6]
+            double r0 = r0 - r2
+            double r0 = r0 / r7
+            r13[r6] = r0
+            int r6 = r6 + 1
+            goto L22
+        L35:
+            r4 = r9
+            goto L11
+        L37:
+            int r0 = r2 + (-1)
+            r3 = r1[r0]
+            int r0 = (r11 > r3 ? 1 : (r11 == r3 ? 0 : -1))
+            if (r0 < 0) goto L10
+            goto Lf
+        L40:
+            return
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.core.motion.utils.LinearCurveFit.getSlope(double, double[]):void");
+    }
+
+    /* JADX WARN: Removed duplicated region for block: B:4:0x000a A[PHI: r4
+  0x000a: PHI (r4v4 double) = (r4v0 double), (r4v1 double) binds: [B:3:0x0008, B:13:0x0031] A[DONT_GENERATE, DONT_INLINE]] */
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    /*
+        Code decompiled incorrectly, please refer to instructions dump.
+        To view partially-correct code enable 'Show inconsistent code' option in preferences
+    */
+    public double getSlope(double r8, int r10) {
+        /*
+            r7 = this;
+            double[] r1 = r7.mT
+            int r3 = r1.length
+            r2 = 0
+            r4 = r1[r2]
+            int r0 = (r8 > r4 ? 1 : (r8 == r4 ? 0 : -1))
+            if (r0 >= 0) goto L2b
+        La:
+            r8 = r4
+        Lb:
+            int r0 = r3 + (-1)
+            if (r2 >= r0) goto L34
+            double[] r1 = r7.mT
+            int r6 = r2 + 1
+            r4 = r1[r6]
+            int r0 = (r8 > r4 ? 1 : (r8 == r4 ? 0 : -1))
+            if (r0 > 0) goto L29
+            r0 = r1[r2]
+            double r4 = r4 - r0
+            double[][] r1 = r7.mY
+            r0 = r1[r2]
+            r2 = r0[r10]
+            r0 = r1[r6]
+            r0 = r0[r10]
+            double r0 = r0 - r2
+            double r0 = r0 / r4
+            return r0
+        L29:
+            r2 = r6
+            goto Lb
+        L2b:
+            int r0 = r3 + (-1)
+            r4 = r1[r0]
+            int r0 = (r8 > r4 ? 1 : (r8 == r4 ? 0 : -1))
+            if (r0 < 0) goto Lb
+            goto La
+        L34:
+            r0 = 0
+            return r0
+        */
+        throw new UnsupportedOperationException("Method not decompiled: androidx.constraintlayout.core.motion.utils.LinearCurveFit.getSlope(double, int):double");
+    }
+
+    @Override // androidx.constraintlayout.core.motion.utils.CurveFit
+    public double[] getTimePoints() {
+        return this.mT;
+    }
+}

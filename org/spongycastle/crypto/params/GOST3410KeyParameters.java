@@ -1,0 +1,15 @@
+package org.spongycastle.crypto.params;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes2.dex */
+public class GOST3410KeyParameters extends AsymmetricKeyParameter {
+    private GOST3410Parameters params;
+
+    public GOST3410KeyParameters(boolean z, GOST3410Parameters gOST3410Parameters) {
+        super(z);
+        this.params = gOST3410Parameters;
+    }
+
+    public GOST3410Parameters getParameters() {
+        return this.params;
+    }
+}

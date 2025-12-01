@@ -1,0 +1,52 @@
+package org.spongycastle.cert.dane;
+
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Collections;
+import java.util.HashMap;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Map;
+import org.spongycastle.util.CollectionStore;
+import org.spongycastle.util.Selector;
+import org.spongycastle.util.Store;
+import org.spongycastle.util.StoreException;
+
+/* loaded from: C:\Users\Administrator\AppData\Local\Temp\apk-editor-studio\apk\{d78a09b9-539d-4a9f-af93-9b53880eb23b}\classes2.dex */
+public class DANEEntryStore implements Store {
+    private final Map entries;
+
+    DANEEntryStore(List list) {
+        HashMap map = new HashMap();
+        Iterator it2 = list.iterator();
+        while (it2.hasNext()) {
+            DANEEntry dANEEntry = (DANEEntry) it2.next();
+            map.put(dANEEntry.getDomainName(), dANEEntry);
+        }
+        this.entries = Collections.unmodifiableMap(map);
+    }
+
+    @Override // org.spongycastle.util.Store
+    public Collection getMatches(Selector selector) throws StoreException {
+        if (selector == null) {
+            return this.entries.values();
+        }
+        ArrayList arrayList = new ArrayList();
+        for (Object obj : this.entries.values()) {
+            if (selector.match(obj)) {
+                arrayList.add(obj);
+            }
+        }
+        return Collections.unmodifiableList(arrayList);
+    }
+
+    public Store toCertificateStore() throws StoreException {
+        Collection matches = getMatches(null);
+        ArrayList arrayList = new ArrayList(matches.size());
+        Iterator it2 = matches.iterator();
+        while (it2.hasNext()) {
+            arrayList.add(((DANEEntry) it2.next()).getCertificate());
+        }
+        return new CollectionStore(arrayList);
+    }
+}
